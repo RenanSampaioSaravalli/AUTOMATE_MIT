@@ -1,0 +1,59 @@
+{
+  "PeriodoApuracao": {
+    "MesApuracao": 3,
+    "AnoApuracao": 2026
+  },
+  "DadosIniciais": {
+    "SemMovimento": false,
+    "QualificacaoPj": 1,
+    "TributacaoLucro": 3,
+    "VariacoesMonetarias": 1,
+    "RegimePisCofins": 1,
+    "ResponsavelApuracao": {
+      "CpfResponsavel": "56787827182",
+      "TelResponsavel": {
+        "Ddd": "17",
+        "NumTelefone": "991484023"
+      },
+      "EmailResponsavel": "renansaravalli@email.com",
+      "RegistroCrc": {
+        "UfRegistro": "SP",
+        "NumRegistro": "10"
+      }
+    }
+  },
+  "Debitos": {
+    "BalancoLucroReal": true,
+    "Irpj": {
+      "ListaDebitos": [
+        {
+          "IdDebito": 1,
+          "CodigoDebito": "1",
+          "ValorDebito": 1000
+        }
+      ]
+    },
+    "Csll": {
+      "ListaDebitos": [
+        {
+          "IdDebito": 1,
+          "ValorDebito": 2000
+        },
+        {
+          "IdDebito": 2,
+          "ValorDebito": 3000
+        }
+      ]
+    },
+    "PisPasep": {
+      "ListaDebitos": [
+        {
+          "IdDebito": 1,
+          "CodigoDebito": "2",
+          "PaDebito": 311,
+          "ValorDebito": 2010
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automação MIT - Gestão de Débitos Corporativos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-left">
+            <h1>⚡ Automação MIT</h1>
+            <span class="subtitle">Gestão de Débitos Corporativos</span>
+        </div>
+        <div class="header-right">
+            <button id="btnImportCSV" class="btn btn-outline" title="Importar dados de CSV">📄 Importar CSV</button>
+            <input type="file" id="csvFileInput" accept=".csv" style="display:none">
+            <button id="btnAddCompany" class="btn btn-primary">+ Nova Empresa</button>
+            <button id="btnExportAll" class="btn btn-success">📥 Exportar Todos</button>
+        </div>
+    </header>
+
+    <main class="app-main">
+        <div class="toolbar">
+            <div class="toolbar-left">
+                <span id="companyCount">0 empresas</span>
+            </div>
+            <div class="toolbar-right">
+                <button id="btnSave" class="btn btn-sm" title="Salvar no navegador">💾 Salvar</button>
+                <button id="btnClearAll" class="btn btn-sm btn-danger">🗑️ Limpar Tudo</button>
+            </div>
+        </div>
+
+        <div class="spreadsheet-wrapper" style="display:none">
+            <table class="spreadsheet" id="mainTable">
+                <thead>
+                    <tr>
+                        <th class="col-expand"></th>
+                        <th class="col-num">#</th>
+                        <th class="col-name">Empresa</th>
+                        <th class="col-cnpj">CNPJ</th>
+                        <th class="col-period">Período</th>
+                        <th class="col-qual">Qual. PJ</th>
+                        <th class="col-trib">Trib. Lucro</th>
+                        <th class="col-amount">IRPJ</th>
+                        <th class="col-amount">CSLL</th>
+                        <th class="col-amount">IRRF</th>
+                        <th class="col-amount">PIS</th>
+                        <th class="col-amount">COFINS</th>
+                        <th class="col-amount">Outros</th>
+                        <th class="col-total">Total</th>
+                        <th class="col-actions">Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody"></tbody>
+            </table>
+        </div>
+
+        <div id="emptyState" class="empty-state">
+            <div class="empty-icon">📋</div>
+            <p>Nenhuma empresa cadastrada.</p>
+            <p>Clique em <strong>+ Nova Empresa</strong> para começar.</p>
+        </div>
+    </main>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="js/codes.js"></script>
+    <script src="js/export.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
